@@ -51,7 +51,7 @@ go test ./tests/... -v -cover
 
 Result:
 
-![unit](assets/unit.png)
+assets/unit.png
 ```
 
 ### 2. Performance & Security (Load Testing)
@@ -72,7 +72,7 @@ Blocked Requests (429 Too Many Requests): 9,802 (Successfully intercepted at the
 
 Server Crashes/Errors (500/502): 0
 
-![loadtest](assets/loadtest.png)
+assets/loadtest.png
 ```
 
 
