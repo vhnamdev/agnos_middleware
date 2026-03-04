@@ -49,10 +49,9 @@ Run All Tests
 ```bash
 go test ./tests/... -v -cover
 
-Result:
-
-assets/unit.png
 ```
+**Result:**
+![unit](assets/unit.png)
 
 ### 2. Performance & Security (Load Testing)
 ``` bash
@@ -72,9 +71,10 @@ Blocked Requests (429 Too Many Requests): 9,802 (Successfully intercepted at the
 
 Server Crashes/Errors (500/502): 0
 
-assets/loadtest.png
-```
 
+```
+**Result:**
+![loadtest](assets/)
 
 
 ## Project Structure
