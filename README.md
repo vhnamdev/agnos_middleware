@@ -74,7 +74,7 @@ Server Crashes/Errors (500/502): 0
 
 ```
 **Result:**
-![loadtest](assets/)
+![loadtest](assets/loadtest.png)
 
 
 ## Project Structure
