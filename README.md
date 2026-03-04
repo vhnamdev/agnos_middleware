@@ -1,9 +1,10 @@
+
 # Agnos Backend Middleware
 
 A high-performance, production-ready backend service built with Go for the Agnos technical assessment. This service acts as a secure middleware connecting medical staff to an external Hospital Information System (HIS).
 
-## Key Features & Architectural Decisions
 
+## Key Features & Architectural Decisions
 * **Clean Architecture & Standard Go Layout:** Highly modular codebase separating transport, business logic, and data layers (`cmd`, `internal`, `pkg`, `deployments`).
 * **Robust Authentication:** Secure JWT-based Auth (Access & Refresh Tokens) with session management and strict middleware validation.
 * **External HIS Integration:** Designed to reliably fetch and map patient data from external hospital systems with proper error handling.
@@ -12,10 +13,7 @@ A high-performance, production-ready backend service built with Go for the Agnos
 * **Comprehensive Testing:** High test coverage featuring Unit tests (Service/Repo layer with Mocks) and HTTP/Integration tests (Controller layer).
 * **Containerized:** Fully Dockerized setup (App, PostgreSQL, Nginx, Mock HIS) for a seamless "one-click" deployment.
 
----
-
 ## Tech Stack
-
 * **Language:** Go (Golang) 1.23
 * **Web Framework:** Gin-Gonic
 * **Database:** PostgreSQL (with GORM)
@@ -24,39 +22,32 @@ A high-performance, production-ready backend service built with Go for the Agnos
 * **Infrastructure:** Docker & Docker Compose
 
 
-
-## Getting Started
-
-The easiest way to start the entire stack is via Docker Compose.
-
 ### 1. Start the Environment
-```bash
+
 docker-compose up -d --build
 
 The API is routed via Nginx and will be available at http://localhost:8080 (or your configured port).
 
 ### 2. Stop the Environment
-```bash
+
 docker-compose down
 
-### Testing & Quality Assurance
+
+## Testing & Quality Assurance
+
 The project employs a strict testing strategy, separating business logic unit tests from HTTP transport integration tests.
 
 
 Run All Tests
-
 ### 1. Unit tests & HTTP/Integration tests
 
 go test ./tests/... -v -cover
-
-Result:
-
-![unit_test](assets/unit_test.png)
 
 
 ### 2. Performance & Security (Load Testing)
 
 go run .\cmd\loadtest\
+
 
 To prove the system's resilience and the necessity of the Rate Limiter, a custom load test script (cmd/loadtest/main.go) was executed against the API.
 
@@ -72,11 +63,8 @@ Blocked Requests (429 Too Many Requests): 9,802 (Successfully intercepted at the
 
 Server Crashes/Errors (500/502): 0
 
-![unit_test](assets/loadtest.png)
 
-
-
-### Project Structure
+## Project Structure
 
 .
 ├── cmd/
