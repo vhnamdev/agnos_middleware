@@ -14,7 +14,7 @@ A high-performance, production-ready backend service built with Go for the Agnos
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 * **Language:** Go (Golang) 1.23
 * **Web Framework:** Gin-Gonic
@@ -23,7 +23,7 @@ A high-performance, production-ready backend service built with Go for the Agnos
 * **Testing:** Testify (Mock & Assert)
 * **Infrastructure:** Docker & Docker Compose
 
----
+
 
 ## Getting Started
 
@@ -35,27 +35,26 @@ docker-compose up -d --build
 
 The API is routed via Nginx and will be available at http://localhost:8080 (or your configured port).
 
-2. Stop the Environment
-Bash
+### 2. Stop the Environment
+```bash
 docker-compose down
 
-Testing & Quality Assurance
+### Testing & Quality Assurance
 The project employs a strict testing strategy, separating business logic unit tests from HTTP transport integration tests.
 
----
 
 Run All Tests
 
-1. Unit tests & HTTP/Integration tests
+### 1. Unit tests & HTTP/Integration tests
 
 go test ./tests/... -v -cover
 
 Result:
 
-![alt text](image-1.png)
+![unit_test](assets/unit_test.png)
 
 
-2. Performance & Security (Load Testing)
+### 2. Performance & Security (Load Testing)
 
 go run .\cmd\loadtest\
 
@@ -73,11 +72,11 @@ Blocked Requests (429 Too Many Requests): 9,802 (Successfully intercepted at the
 
 Server Crashes/Errors (500/502): 0
 
-![alt text](image.png)
+![unit_test](assets/loadtest.png)
 
----
 
-Project Structure
+
+### Project Structure
 
 .
 ├── cmd/
@@ -104,4 +103,4 @@ Project Structure
 └── Dockerfile          # Multi-stage build instructions for the Go App
 
 
-Author: Vu Hoang Nam
+### Author: Vu Hoang Nam
